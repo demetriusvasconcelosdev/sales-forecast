@@ -23,3 +23,15 @@ Label validation lives in `analysis/domain.py`. The workflow accepts a data sour
 ## Verification
 
 Run `python -m unittest discover -s tests` and `python analyze.py` from the repository root.
+
+<!-- fluxo -->
+## Análise com dados de demonstração
+
+A divisão preserva a ordem temporal. O modelo aprende com os primeiros 80% dos registros e estima a receita do período final. Compare as previsões com a diagonal de referência.
+
+Execute `python analyze.py` sem argumentos para usar a amostra incluída ou gerada pelo projeto. A execução produz `output/evaluation.png` e grava o resumo em `output/summary.csv`.
+
+**1. Receitas previstas no período reservado para teste**
+
+![Receitas previstas no período reservado para teste](docs/fluxo/1.png)
+<!-- /fluxo -->
